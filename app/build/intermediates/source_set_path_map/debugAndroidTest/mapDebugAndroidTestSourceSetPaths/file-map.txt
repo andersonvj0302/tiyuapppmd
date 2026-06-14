@@ -1,0 +1,5 @@
+com.tiyu.app.test.app-core-1.6.1-0 C:\Users\ander\.gradle\caches\transforms-4\f93a948834773dab238cf14ca057ad70\transformed\core-1.6.1\res
+com.tiyu.app.test.app-androidTest-1 E:\ProyectoInnovacionPDM\ProyectoInnovacionPDM2026-GT03-Grupo03\app\build\generated\res\resValues\androidTest\debug
+com.tiyu.app.test.app-mergeDebugAndroidTestResources-2 E:\ProyectoInnovacionPDM\ProyectoInnovacionPDM2026-GT03-Grupo03\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.tiyu.app.test.app-mergeDebugAndroidTestResources-3 E:\ProyectoInnovacionPDM\ProyectoInnovacionPDM2026-GT03-Grupo03\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.tiyu.app.test.app-debugAndroidTest-4 E:\ProyectoInnovacionPDM\ProyectoInnovacionPDM2026-GT03-Grupo03\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

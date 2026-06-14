@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tiyu_background">#1A1A1A</color>
+    <color name="tiyu_surface">#E6E6E6</color>
+    <color name="tiyu_primary">#C63A36</color>
+    <color name="tiyu_primary_dark">#2B2625</color>
+    <color name="tiyu_text_dark">#1F1B1A</color>
+    <color name="tiyu_text_muted">#777777</color>
+    <color name="tiyu_white">#FFFFFF</color>
+    <color name="tiyu_gray_button">#CCCCCC</color>
+</resources>

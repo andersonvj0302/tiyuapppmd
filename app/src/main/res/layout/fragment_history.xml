@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:background="@color/tiyu_background"
+
+    android:orientation="vertical">
+
+
+
+    <com.google.android.material.appbar.MaterialToolbar
+
+        android:id="@+id/toolbar"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:background="@color/tiyu_background"
+
+        app:navigationIcon="@android:drawable/ic_media_previous"
+
+        app:navigationIconTint="@color/tiyu_white"
+
+        android:title="@string/history_title"
+
+        android:titleTextColor="@color/tiyu_white" />
+
+
+
+    <androidx.cardview.widget.CardView
+
+        android:id="@+id/historyCard"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="0dp"
+
+        android:layout_weight="1"
+
+        android:layout_marginStart="16dp"
+
+        android:layout_marginTop="8dp"
+
+        android:layout_marginEnd="16dp"
+
+        android:layout_marginBottom="16dp"
+
+        app:cardBackgroundColor="@color/tiyu_surface"
+
+        app:cardCornerRadius="24dp"
+
+        app:cardElevation="0dp">
+
+
+
+        <FrameLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent">
+
+
+
+            <androidx.recyclerview.widget.RecyclerView
+
+                android:id="@+id/recyclerHistory"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="match_parent"
+
+                android:clipToPadding="false"
+
+                android:padding="12dp" />
+
+
+
+            <TextView
+
+                android:id="@+id/tvHistoryEmpty"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="match_parent"
+
+                android:gravity="center"
+
+                android:padding="24dp"
+
+                android:text="@string/history_empty"
+
+                android:textColor="@color/tiyu_text_dark"
+
+                android:textSize="16sp"
+
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+</LinearLayout>
+

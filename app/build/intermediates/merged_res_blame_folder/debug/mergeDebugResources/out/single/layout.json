@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/activity_main.xml",
+        "source": "com.tiyu.app-main-69:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/item_recent_activity.xml",
+        "source": "com.tiyu.app-main-69:/layout/item_recent_activity.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/fragment_history.xml",
+        "source": "com.tiyu.app-main-69:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/fragment_auth.xml",
+        "source": "com.tiyu.app-main-69:/layout/fragment_auth.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/fragment_biometric.xml",
+        "source": "com.tiyu.app-main-69:/layout/fragment_biometric.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/fragment_welcome.xml",
+        "source": "com.tiyu.app-main-69:/layout/fragment_welcome.xml"
+    },
+    {
+        "merged": "com.tiyu.app-mergeDebugResources-66:/layout/fragment_home.xml",
+        "source": "com.tiyu.app-main-69:/layout/fragment_home.xml"
+    }
+]

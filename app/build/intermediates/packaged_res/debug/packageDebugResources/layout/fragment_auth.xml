@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent">
+
+
+
+    <ImageView
+
+        android:id="@+id/ivBackground"
+
+        android:layout_width="0dp"
+
+        android:layout_height="0dp"
+
+        android:contentDescription="@string/welcome_title"
+
+        android:scaleType="centerCrop"
+
+        android:src="@drawable/img_runner_bg"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <View
+
+        android:layout_width="0dp"
+
+        android:layout_height="0dp"
+
+        android:background="@drawable/bg_auth_overlay"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <TextView
+
+        android:id="@+id/tvLogo"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="56dp"
+
+        android:text="@string/welcome_title"
+
+        android:textColor="@color/tiyu_primary"
+
+        android:textSize="64sp"
+
+        android:textStyle="bold|italic"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <TextView
+
+        android:id="@+id/tvTitle"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="8dp"
+
+        android:textColor="@color/tiyu_white"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintEnd_toEndOf="@id/tvLogo"
+
+        app:layout_constraintStart_toStartOf="@id/tvLogo"
+
+        app:layout_constraintTop_toBottomOf="@id/tvLogo" />
+
+
+
+    <ScrollView
+
+        android:id="@+id/formScroll"
+
+        android:layout_width="0dp"
+
+        android:layout_height="0dp"
+
+        android:layout_marginStart="30dp"
+
+        android:layout_marginTop="16dp"
+
+        android:layout_marginEnd="30dp"
+
+        android:fillViewport="true"
+
+        android:scrollbars="none"
+
+        app:layout_constraintBottom_toTopOf="@id/btnAction"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+
+
+        <LinearLayout
+
+            android:id="@+id/formContainer"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:paddingBottom="8dp">
+
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginStart="15dp"
+
+                android:layout_marginBottom="5dp"
+
+                android:text="@string/username"
+
+                android:textColor="@color/tiyu_primary"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold|italic" />
+
+
+
+            <EditText
+
+                android:id="@+id/etUsername"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="55dp"
+
+                android:layout_marginBottom="16dp"
+
+                android:background="@drawable/bg_input_field"
+
+                android:inputType="textPersonName"
+
+                android:paddingStart="20dp"
+
+                android:paddingEnd="20dp"
+
+                android:textColor="@color/tiyu_text_dark"
+
+                android:textColorHint="@color/tiyu_text_muted" />
+
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginStart="15dp"
+
+                android:layout_marginBottom="5dp"
+
+                android:text="@string/password"
+
+                android:textColor="@color/tiyu_primary"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold|italic" />
+
+
+
+            <EditText
+
+                android:id="@+id/etPassword"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="55dp"
+
+                android:layout_marginBottom="16dp"
+
+                android:background="@drawable/bg_input_field"
+
+                android:inputType="textPassword"
+
+                android:paddingStart="20dp"
+
+                android:paddingEnd="20dp"
+
+                android:textColor="@color/tiyu_text_dark"
+
+                android:textColorHint="@color/tiyu_text_muted" />
+
+
+
+            <LinearLayout
+
+                android:id="@+id/emailLayout"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+
+                android:visibility="gone">
+
+
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginStart="15dp"
+
+                    android:layout_marginBottom="5dp"
+
+                    android:text="@string/email"
+
+                    android:textColor="@color/tiyu_primary"
+
+                    android:textSize="20sp"
+
+                    android:textStyle="bold|italic" />
+
+
+
+                <EditText
+
+                    android:id="@+id/etEmail"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="55dp"
+
+                    android:layout_marginBottom="16dp"
+
+                    android:background="@drawable/bg_input_field"
+
+                    android:inputType="textEmailAddress"
+
+                    android:paddingStart="20dp"
+
+                    android:paddingEnd="20dp"
+
+                    android:textColor="@color/tiyu_text_dark"
+
+                    android:textColorHint="@color/tiyu_text_muted" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+
+                android:id="@+id/confirmPasswordLayout"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+
+                android:visibility="gone">
+
+
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginStart="15dp"
+
+                    android:layout_marginBottom="5dp"
+
+                    android:text="@string/confirm_password"
+
+                    android:textColor="@color/tiyu_primary"
+
+                    android:textSize="20sp"
+
+                    android:textStyle="bold|italic" />
+
+
+
+                <EditText
+
+                    android:id="@+id/etConfirmPassword"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="55dp"
+
+                    android:background="@drawable/bg_input_field"
+
+                    android:inputType="textPassword"
+
+                    android:paddingStart="20dp"
+
+                    android:paddingEnd="20dp"
+
+                    android:textColor="@color/tiyu_text_dark"
+
+                    android:textColorHint="@color/tiyu_text_muted" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+    <com.google.android.material.button.MaterialButton
+
+        android:id="@+id/btnAction"
+
+        style="@style/TiyuButton.Red"
+
+        android:layout_width="0dp"
+
+        android:layout_height="60dp"
+
+        android:layout_marginStart="40dp"
+
+        android:layout_marginEnd="40dp"
+
+        android:layout_marginBottom="12dp"
+
+        app:layout_constraintBottom_toTopOf="@id/tvAuthHint"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+
+    <TextView
+
+        android:id="@+id/tvAuthHint"
+
+        android:layout_width="0dp"
+
+        android:layout_height="wrap_content"
+
+        android:layout_marginStart="24dp"
+
+        android:layout_marginEnd="24dp"
+
+        android:layout_marginBottom="24dp"
+
+        android:background="@drawable/bg_hint_panel"
+
+        android:padding="12dp"
+
+        android:text="@string/auth_hint"
+
+        android:textAlignment="center"
+
+        android:textColor="@color/tiyu_white"
+
+        android:textSize="13sp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

@@ -1,0 +1,10 @@
+#Sat Jun 13 21:51:33 CST 2026
+base.0=E\:\\ProyectoInnovacionPDM\\ProyectoInnovacionPDM2026-GT03-Grupo03\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeExtDexDebugAndroidTest\\classes.dex
+base.1=E\:\\ProyectoInnovacionPDM\\ProyectoInnovacionPDM2026-GT03-Grupo03\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+base.2=E\:\\ProyectoInnovacionPDM\\ProyectoInnovacionPDM2026-GT03-Grupo03\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\2\\classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=2/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex

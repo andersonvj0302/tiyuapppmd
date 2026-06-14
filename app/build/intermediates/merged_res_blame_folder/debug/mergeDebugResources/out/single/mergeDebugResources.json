@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_auth_overlay.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_auth_overlay.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_fragment_welcome.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/fragment_welcome.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_circle_inner_red.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_circle_inner_red.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_button_gray.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_button_gray.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_input_field.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_circle_outer.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_circle_outer.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_img_runner_bg.jpg.flat",
+        "source": "com.tiyu.app-main-69:/drawable/img_runner_bg.jpg"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_activity_main.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_fragment_auth.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/fragment_auth.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_fragment_history.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_fragment_biometric.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/fragment_biometric.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_hint_panel.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_hint_panel.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_item_recent_activity.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/item_recent_activity.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/layout_fragment_home.xml.flat",
+        "source": "com.tiyu.app-main-69:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/drawable_bg_button_red.xml.flat",
+        "source": "com.tiyu.app-main-69:/drawable/bg_button_red.xml"
+    },
+    {
+        "merged": "com.tiyu.app-debug-67:/navigation_nav_graph.xml.flat",
+        "source": "com.tiyu.app-main-69:/navigation/nav_graph.xml"
+    }
+]

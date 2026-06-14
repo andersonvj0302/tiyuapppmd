@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Tiyu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tiyu_primary</item>
+        <item name="colorOnPrimary">@color/tiyu_white</item>
+        <item name="colorSecondary">@color/tiyu_primary</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/tiyu_background</item>
+        <item name="android:windowBackground">@color/tiyu_background</item>
+    </style>
+</resources>
